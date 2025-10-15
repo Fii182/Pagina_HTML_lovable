@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sua Loja Online Completa em 1 Clique - WordPress + WooCommerce + Bling</title>
+    <meta name="description" content="WordPress + WooCommerce + Bling integrados. Gestão automática de estoque, pedidos e notas fiscais. Comece a vender hoje!">
+    <meta name="keywords" content="loja online, e-commerce, wordpress, woocommerce, bling, nfe, estoque, vendas">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Solução Completa WordPress + WooCommerce + Bling",
+        "description": "Plataforma integrada para e-commerce com gestão automática de estoque e notas fiscais",
+        "offers": {
+            "@type": "Offer",
+            "price": "49.00",
+            "priceCurrency": "BRL",
+            "priceValidUntil": "2024-12-31"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        🚀 OFERTA ESPECIAL - ATÉ 40% OFF
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Sua Loja Online
+                        <span class="text-gradient">Completa</span> em 
+                        <span class="text-gradient">1 Clique</span>
+                    </h1>
+                    
+                    <p class="hero-description">
+                        WordPress + WooCommerce + Bling integrados. 
+                        <strong>Gestão automática</strong> de estoque, 
+                        pedidos e notas fiscais. <strong>Comece a vender hoje!</strong>
+                    </p>
+
+                    <div class="hero-pricing">
+                        <div class="pricing-label">A partir de</div>
+                        <div class="pricing-values">
+                            <span class="price">R$ 49</span>
+                            <span class="period">/mês</span>
+                        </div>
+                        <div class="discount-badge">40% OFF</div>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-lg" onclick="scrollToSection('plans')">
+                            Ver Planos <span class="btn-icon">→</span>
+                        </button>
+                        <button class="btn btn-outline btn-lg" onclick="openDemoModal()">
+                            Demonstração Grátis
+                        </button>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="rating">
+                            <div class="stars">
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                                <span class="star">★</span>
+                            </div>
+                            <span>4.9/5 de satisfação</span>
+                        </div>
+                        <div class="stores">
+                            <strong>+2.000</strong> lojas ativas
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="assets/hero-ecommerce.jpg" alt="Empreendedor gerenciando loja online com WordPress e WooCommerce">
+                        
+                        <!-- Floating elements -->
+                        <div class="floating-badge floating-badge-top">
+                            ⚡ Setup em 5min
+                        </div>
+                        
+                        <div class="floating-card floating-card-bottom">
+                            <div class="card-label">Vendas este mês</div>
+                            <div class="card-value">+47%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number text-primary">+2.000</div>
+                    <div class="stat-label">lojas online ativas</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number text-success">+50.000</div>
+                    <div class="stat-label">pedidos processados</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number text-primary">+5 anos</div>
+                    <div class="stat-label">especializados em e-commerce</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number text-success">99.9%</div>
+                    <div class="stat-label">uptime garantido</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section id="plans" class="plans-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">🎯 PLANOS ESPECIAIS</div>
+                <h2 class="section-title">
+                    Escolha o Plano Ideal para Seu <span class="text-gradient">E-commerce</span>
+                </h2>
+                <p class="section-description">
+                    WordPress + WooCommerce + Bling integrados. Gestão completa da sua loja online com a facilidade que você merece.
+                </p>
+            </div>
+
+            <div class="plans-grid">
+                <!-- Plano Lojinha -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <div class="plan-icon">
+                            <span class="icon-rocket">🚀</span>
+                        </div>
+                        <h3 class="plan-name">Plano Lojinha</h3>
+                        <p class="plan-subtitle">Perfeito para quem está começando</p>
+                        
+                        <div class="plan-pricing">
+                            <div class="pricing-row">
+                                <span class="original-price">R$ 89</span>
+                                <div class="discount-badge">45% OFF</div>
+                            </div>
+                            <div class="current-price">
+                                <span class="price">R$ 49</span>
+                                <span class="period">/mês</span>
+                            </div>
+                            <p class="pricing-note">Valor promocional por 12 meses</p>
+                        </div>
+                    </div>
+
+                    <div class="plan-features">
+                        <ul class="features-list">
+                            <li><span class="check-icon">✓</span> WordPress otimizado para e-commerce</li>
+                            <li><span class="check-icon">✓</span> WooCommerce pré-configurado</li>
+                            <li><span class="check-icon">✓</span> Integração básica com Bling</li>
+                            <li><span class="check-icon">✓</span> Até 100 produtos</li>
+                            <li><span class="check-icon">✓</span> Backup diário automático</li>
+                            <li><span class="check-icon">✓</span> SSL gratuito incluído</li>
+                            <li><span class="check-icon">✓</span> Suporte por email</li>
+                            <li><span class="check-icon">✓</span> Domínio grátis no 1º ano</li>
+                            <li><span class="check-icon">✓</span> Templates responsivos</li>
+                            <li><span class="check-icon">✓</span> Relatórios básicos de vendas</li>
+                        </ul>
+                    </div>
+
+                    <button class="btn btn-outline btn-full" onclick="selectPlan('lojinha')">
+                        Escolher Plano
+                    </button>
+
+                    <div class="plan-guarantee">
+                        ✓ 30 dias de garantia • ✓ Migração gratuita • ✓ Suporte incluído
+                    </div>
+                </div>
+
+                <!-- Plano Business -->
+                <div class="plan-card plan-popular">
+                    <div class="popular-badge">⭐ MAIS ESCOLHIDO</div>
+                    
+                    <div class="plan-header">
+                        <div class="plan-icon">
+                            <span class="icon-crown">👑</span>
+                        </div>
+                        <h3 class="plan-name">Plano Business</h3>
+                        <p class="plan-subtitle">Para negócios em crescimento</p>
+                        
+                        <div class="plan-pricing">
+                            <div class="pricing-row">
+                                <span class="original-price">R$ 149</span>
+                                <div class="discount-badge">40% OFF</div>
+                            </div>
+                            <div class="current-price">
+                                <span class="price">R$ 89</span>
+                                <span class="period">/mês</span>
+                            </div>
+                            <p class="pricing-note">Valor promocional por 12 meses</p>
+                        </div>
+                    </div>
+
+                    <div class="plan-features">
+                        <ul class="features-list">
+                            <li><span class="check-icon">✓</span> Tudo do Plano Lojinha, mais:</li>
+                            <li><span class="check-icon">✓</span> Produtos ilimitados</li>
+                            <li><span class="check-icon">✓</span> Integração completa com Bling</li>
+                            <li><span class="check-icon">✓</span> Automação de notas fiscais</li>
+                            <li><span class="check-icon">✓</span> Gestão de estoque em tempo real</li>
+                            <li><span class="check-icon">✓</span> Múltiplas formas de pagamento</li>
+                            <li><span class="check-icon">✓</span> Suporte prioritário 24/7</li>
+                            <li><span class="check-icon">✓</span> Relatórios avançados</li>
+                            <li><span class="check-icon">✓</span> Marketing por email incluído</li>
+                            <li><span class="check-icon">✓</span> Checkout otimizado</li>
+                            <li><span class="check-icon">✓</span> Integração com marketplace</li>
+                        </ul>
+                    </div>
+
+                    <button class="btn btn-primary btn-full" onclick="selectPlan('business')">
+                        🚀 Começar Agora
+                    </button>
+
+                    <div class="plan-guarantee">
+                        ✓ 30 dias de garantia • ✓ Migração gratuita • ✓ Suporte incluído
+                    </div>
+                </div>
+            </div>
+
+            <div class="plans-cta">
+                <p>Dúvidas sobre qual plano escolher? 
+                    <button class="link-button" onclick="openContactModal()">Fale com nosso especialista →</button>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section id="why-choose" class="why-choose-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">🏆 VANTAGENS EXCLUSIVAS</div>
+                <h2 class="section-title">
+                    Por que Escolher Nossa <span class="text-gradient">Solução Completa?</span>
+                </h2>
+                <p class="section-description">
+                    A única plataforma que une WordPress, WooCommerce e Bling em uma solução integrada para seu e-commerce
+                </p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <span class="icon-zap">⚡</span>
+                    </div>
+                    <h3 class="benefit-title">Setup em 5 Minutos</h3>
+                    <p class="benefit-description">WordPress e WooCommerce pré-configurados. Bling integrado automaticamente. Sua loja online funcionando hoje mesmo.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <span class="icon-cart">🛒</span>
+                    </div>
+                    <h3 class="benefit-title">E-commerce Completo</h3>
+                    <p class="benefit-description">WooCommerce otimizado com todas as funcionalidades: carrinho, checkout, cupons, fretes e múltiplas formas de pagamento.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <span class="icon-file">📄</span>
+                    </div>
+                    <h3 class="benefit-title">Notas Fiscais Automáticas</h3>
+                    <p class="benefit-description">Integração nativa com Bling. NFe geradas automaticamente a cada venda. Sem complicação, sem trabalho manual.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <span class="icon-chart">📊</span>
+                    </div>
+                    <h3 class="benefit-title">Gestão Inteligente</h3>
+                    <p class="benefit-description">Estoque sincronizado em tempo real. Relatórios detalhados de vendas. Dashboard completo para acompanhar seu crescimento.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <span class="icon-shield">🛡️</span>
+                    </div>
+                    <h3 class="benefit-title">Segurança Garantida</h3>
+                    <p class="benefit-description">SSL gratuito, backups diários automáticos, atualizações de segurança. Sua loja e dados dos clientes sempre protegidos.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <span class="icon-headphones">🎧</span>
+                    </div>
+                    <h3 class="benefit-title">Suporte Especializado</h3>
+                    <p class="benefit-description">Time especializado em e-commerce. Suporte técnico em português, quando você precisar. Migração gratuita incluída.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <span class="icon-clock">⏰</span>
+                    </div>
+                    <h3 class="benefit-title">Economize Tempo</h3>
+                    <p class="benefit-description">Automação completa: da venda à nota fiscal. Foque no crescimento do seu negócio, não em tarefas repetitivas.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <span class="icon-mobile">📱</span>
+                    </div>
+                    <h3 class="benefit-title">Mobile-First</h3>
+                    <p class="benefit-description">Loja 100% responsiva. Seus clientes compram de qualquer dispositivo. Experiência otimizada para conversão.</p>
+                </div>
+            </div>
+
+            <div class="integration-highlight">
+                <h3 class="highlight-title">
+                    Tudo Integrado em <span class="text-gradient">Uma Única Plataforma</span>
+                </h3>
+                <div class="integration-grid">
+                    <div class="integration-item">
+                        <div class="integration-emoji">🎨</div>
+                        <div class="integration-title">WordPress Otimizado</div>
+                        <div class="integration-description">CMS mais usado do mundo, configurado para e-commerce</div>
+                    </div>
+                    <div class="integration-item">
+                        <div class="integration-emoji">🛒</div>
+                        <div class="integration-title">WooCommerce Pré-configurado</div>
+                        <div class="integration-description">Plataforma de e-commerce líder mundial já funcionando</div>
+                    </div>
+                    <div class="integration-item">
+                        <div class="integration-emoji">📊</div>
+                        <div class="integration-title">Bling Nativo</div>
+                        <div class="integration-description">ERP brasileiro integrado para gestão completa</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">💬 DEPOIMENTOS REAIS</div>
+                <h2 class="section-title">
+                    Mais de <span class="text-gradient">2.000 Empreendedores</span> Já Confiam
+                </h2>
+                <p class="section-description">
+                    Veja como nossos clientes transformaram seus negócios com WordPress + WooCommerce + Bling
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">MS</div>
+                        <div class="testimonial-info">
+                            <div class="testimonial-name">Maria Silva</div>
+                            <div class="testimonial-business">Boutique Feminina Online</div>
+                            <div class="testimonial-location">São Paulo, SP</div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+
+                    <div class="testimonial-content">
+                        <div class="quote-icon">"</div>
+                        <p>Em 2 meses dobrei minhas vendas! A integração com o Bling automatizou toda minha gestão. Não perco mais tempo com planilhas.</p>
+                    </div>
+
+                    <div class="testimonial-result">
+                        📈 +120% vendas
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">JS</div>
+                        <div class="testimonial-info">
+                            <div class="testimonial-name">João Santos</div>
+                            <div class="testimonial-business">Loja de Eletrônicos</div>
+                            <div class="testimonial-location">Rio de Janeiro, RJ</div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+
+                    <div class="testimonial-content">
+                        <div class="quote-icon">"</div>
+                        <p>Setup foi realmente em 5 minutos. O WooCommerce já veio configurado e o Bling sincroniza tudo automaticamente. Recomendo!</p>
+                    </div>
+
+                    <div class="testimonial-result">
+                        ⚡ Setup em 5min
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">AC</div>
+                        <div class="testimonial-info">
+                            <div class="testimonial-name">Ana Costa</div>
+                            <div class="testimonial-business">Produtos Artesanais</div>
+                            <div class="testimonial-location">Belo Horizonte, MG</div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-rating">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+
+                    <div class="testimonial-content">
+                        <div class="quote-icon">"</div>
+                        <p>Antes eu gastava horas organizando pedidos e estoque. Agora tudo é automático e posso focar no que realmente importa: vender!</p>
+                    </div>
+
+                    <div class="testimonial-result">
+                        ⏰ 90% menos tempo
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonials-footer">
+                <div class="overall-rating">
+                    <div class="rating-stars">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <span><strong>4.9/5</strong> baseado em +500 avaliações</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">❓ DÚVIDAS FREQUENTES</div>
+                <h2 class="section-title">
+                    Tire Suas <span class="text-gradient">Dúvidas</span>
+                </h2>
+                <p class="section-description">
+                    Tudo que você precisa saber sobre WordPress + WooCommerce + Bling integrados
+                </p>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>O que é o Bling e como funciona a integração?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>O Bling é um sistema ERP brasileiro que gerencia vendas, estoque, notas fiscais e financeiro. Nossa integração é nativa: quando um cliente faz um pedido no WooCommerce, automaticamente é criado no Bling, gera a NFe e atualiza o estoque. Tudo sem intervenção manual.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Preciso ter conhecimento técnico para usar?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Não! Tudo já vem pré-configurado. O WordPress e WooCommerce são instalados e otimizados automaticamente. A integração com o Bling é ativada em alguns cliques. Oferecemos treinamento completo e suporte para qualquer dúvida.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Como funciona a migração da minha loja atual?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nossa equipe faz a migração gratuita da sua loja atual (Shopify, Magento, PrestaShop, etc.) para nossa plataforma. Migramos produtos, clientes, pedidos e configurações. O processo é feito sem interrupção das vendas.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Posso cancelar a qualquer momento?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim! Não há fidelidade. Você pode cancelar quando quiser. Oferecemos 30 dias de garantia total: se não ficar satisfeito, devolvemos 100% do valor pago, sem questionamentos.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>O que acontece com meus dados se eu cancelar?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Seus dados são 100% seus. Ao cancelar, fornecemos backup completo da loja, produtos, clientes e configurações. Você pode migrar para qualquer outro provedor sem perder nada.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Há limite de produtos ou vendas?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No Plano Lojinha há limite de 100 produtos. No Plano Business não há limites: produtos ilimitados, vendas ilimitadas. Os servidores são dimensionados para suportar alto volume de tráfego e transações.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Como funciona o suporte técnico?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Plano Lojinha: suporte por email com resposta em até 24h. Plano Business: suporte prioritário 24/7 por email, chat e telefone. Todos os atendentes são especialistas em e-commerce e Bling.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Preciso pagar pelo Bling separadamente?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim, o Bling tem seus próprios planos (a partir de R$ 29/mês). Mas nossa integração funciona com qualquer plano do Bling. Muitos clientes usam o plano gratuito do Bling que permite até 10 notas fiscais por mês.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-cta">
+                <p>Não encontrou sua dúvida?</p>
+                <div class="contact-info">
+                    📞 Fale com nosso especialista: <span class="phone">(11) 99999-9999</span>
+                </div>
+                <div class="contact-hours">
+                    Atendimento de segunda à sexta, das 9h às 18h
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="final-cta" class="final-cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-badge">🚀 ÚLTIMA CHANCE - OFERTA LIMITADA</div>
+                
+                <h2 class="cta-title">
+                    Comece Sua Loja Online
+                    <br>
+                    <span class="cta-highlight">Hoje Mesmo!</span>
+                </h2>
+                
+                <p class="cta-description">
+                    WordPress + WooCommerce + Bling integrados em <strong>5 minutos</strong>.
+                    <br>
+                    Gestão automática, mais vendas, menos trabalho.
+                </p>
+
+                <div class="cta-benefits">
+                    <div class="cta-benefit">
+                        <div class="benefit-icon">⏰</div>
+                        <h3>Setup em 5min</h3>
+                        <p>Sua loja funcionando hoje</p>
+                    </div>
+                    
+                    <div class="cta-benefit">
+                        <div class="benefit-icon">🎁</div>
+                        <h3>1 Mês Grátis</h3>
+                        <p>Na assinatura anual</p>
+                    </div>
+                    
+                    <div class="cta-benefit">
+                        <div class="benefit-icon">🛡️</div>
+                        <h3>30 dias garantia</h3>
+                        <p>Risco zero para você</p>
+                    </div>
+                </div>
+
+                <div class="cta-buttons">
+                    <button class="btn btn-white btn-xl" onclick="selectPlan('business')">
+                        🚀 Começar Agora - R$ 49/mês
+                        <span class="btn-icon">→</span>
+                    </button>
+                    
+                    <button class="btn btn-outline-white btn-xl" onclick="openContactModal()">
+                        📞 Falar com Especialista
+                    </button>
+                </div>
+
+                <div class="cta-promo">
+                    <div class="promo-text">
+                        ⚡ <strong>Promoção válida até 31/12/2024</strong>
+                    </div>
+                    <div class="promo-features">
+                        <span>✓ Migração gratuita</span>
+                        <span>✓ Domínio grátis</span>
+                        <span>✓ Suporte incluído</span>
+                        <span>✓ SSL grátis</span>
+                    </div>
+                </div>
+
+                <div class="cta-footer">
+                    <div class="footer-text">
+                        Já são +2.000 empreendedores vendendo com nossa plataforma
+                    </div>
+                    <div class="footer-stats">
+                        <span>⭐ 4.9/5 de satisfação</span>
+                        <span>📈 +47% aumento médio nas vendas</span>
+                        <span>⚡ 99.9% uptime</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals -->
+    <!-- Demo Modal -->
+    <div id="demoModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('demoModal')">&times;</span>
+            <h3>Demonstração Grátis</h3>
+            <p>Agende uma demonstração personalizada da nossa plataforma.</p>
+            <form id="demoForm" onsubmit="submitDemoForm(event)">
+                <input type="text" name="name" placeholder="Seu nome" required>
+                <input type="email" name="email" placeholder="Seu email" required>
+                <input type="tel" name="phone" placeholder="Seu telefone" required>
+                <select name="plan" required>
+                    <option value="">Escolha um plano</option>
+                    <option value="lojinha">Plano Lojinha</option>
+                    <option value="business">Plano Business</option>
+                </select>
+                <textarea name="message" placeholder="Conte-nos sobre seu negócio" rows="4"></textarea>
+                <button type="submit" class="btn btn-primary">Agendar Demonstração</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('contactModal')">&times;</span>
+            <h3>Fale com Especialista</h3>
+            <p>Nossa equipe está pronta para ajudar você a escolher o melhor plano.</p>
+            <form id="contactForm" onsubmit="submitContactForm(event)">
+                <input type="text" name="name" placeholder="Seu nome" required>
+                <input type="email" name="email" placeholder="Seu email" required>
+                <input type="tel" name="phone" placeholder="Seu telefone" required>
+                <select name="urgency" required>
+                    <option value="">Quando você quer começar?</option>
+                    <option value="immediate">Imediatamente</option>
+                    <option value="week">Esta semana</option>
+                    <option value="month">Este mês</option>
+                    <option value="planning">Apenas planejando</option>
+                </select>
+                <textarea name="message" placeholder="Descreva seu negócio e necessidades" rows="4"></textarea>
+                <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Plan Selection Modal -->
+    <div id="planModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('planModal')">&times;</span>
+            <h3>Finalizar Assinatura</h3>
+            <p>Você está prestes a começar sua jornada no e-commerce!</p>
+            <form id="planForm" onsubmit="submitPlanForm(event)">
+                <input type="hidden" id="selectedPlan" name="plan">
+                <input type="text" name="name" placeholder="Nome completo" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="tel" name="phone" placeholder="Telefone" required>
+                <input type="text" name="business" placeholder="Nome da empresa/loja" required>
+                <input type="url" name="website" placeholder="Website atual (se houver)">
+                <div class="form-row">
+                    <input type="text" name="domain" placeholder="Domínio desejado" required>
+                    <span class="domain-suffix">.com.br</span>
+                </div>
+                <label class="checkbox-label">
+                    <input type="checkbox" name="terms" required>
+                    Aceito os <a href="#" target="_blank">termos de uso</a> e <a href="#" target="_blank">política de privacidade</a>
+                </label>
+                <button type="submit" class="btn btn-primary">Finalizar Assinatura</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-spinner"></div>
+        <p>Processando sua solicitação...</p>
+    </div>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="success-message">
+        <div class="success-content">
+            <span class="success-icon">✓</span>
+            <h3>Sucesso!</h3>
+            <p id="successText">Sua mensagem foi enviada com sucesso!</p>
+            <button onclick="closeSuccessMessage()" class="btn btn-primary">Fechar</button>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

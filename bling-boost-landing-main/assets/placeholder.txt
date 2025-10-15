@@ -1,0 +1,58 @@
+# Pasta de Assets
+
+Esta pasta deve conter os seguintes arquivos:
+
+## Imagens Obrigatórias:
+
+1. **hero-ecommerce.jpg** - Imagem principal do hero (recomendado: 800x600px)
+   - Mostrar empreendedor gerenciando loja online
+   - Estilo profissional e moderno
+   - Formato JPG otimizado
+
+2. **og-image.jpg** - Imagem para redes sociais (recomendado: 1200x630px)
+   - Logo da empresa + texto da oferta
+   - Formato JPG otimizado
+
+3. **favicon.ico** - Ícone do site (16x16, 32x32, 48x48px)
+   - Logo simplificado
+   - Formato ICO
+
+## Imagens Opcionais:
+
+4. **logo.png** - Logo da empresa (transparente)
+5. **testimonial-*.jpg** - Fotos dos depoimentos
+6. **benefit-*.svg** - Ícones para benefícios
+7. **background-pattern.svg** - Padrão de fundo
+
+## Otimização:
+
+- Use ferramentas como TinyPNG para comprimir
+- Mantenha tamanhos pequenos para carregamento rápido
+- Use formatos WebP quando possível (com fallback)
+- Adicione alt text apropriado no HTML
+
+## Estrutura Sugerida:
+
+```
+assets/
+├── hero-ecommerce.jpg
+├── og-image.jpg
+├── favicon.ico
+├── logo.png
+├── testimonials/
+│   ├── maria-silva.jpg
+│   ├── joao-santos.jpg
+│   └── ana-costa.jpg
+├── icons/
+│   ├── setup.svg
+│   ├── ecommerce.svg
+│   ├── nfe.svg
+│   └── security.svg
+└── backgrounds/
+    ├── pattern.svg
+    └── gradient.jpg
+```
+
+## Licenças:
+
+Certifique-se de que todas as imagens tenham licenças adequadas para uso comercial.
